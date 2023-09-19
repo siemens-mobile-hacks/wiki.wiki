@@ -6,6 +6,8 @@
 
 * [База Патчей](https://patches.kibab.com)
 * [Архив автосборки эльфов](https://archive.perk11.info/elf/) от perk11
+
+# Архивы прошивок и софта
 * [Архив прошивок](https://disk.yandex.ru/d/NHwLJphOEdoeA/flash/FW) от _Danila_Master_
 * [Зеркало прошивок _Danila_Master_](https://stuff.pentium02.org/Siemens/) от Pentium02
 * [Прошивки, софт, схемы, мануалы и солюшены торрент](https://rutracker.org/forum/viewtopic.php?t=2273781)
