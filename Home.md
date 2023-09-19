@@ -7,3 +7,6 @@
 * [База Патчей](https://patches.kibab.com)
 * [Архив автосборки эльфов](https://archive.perk11.info/elf/) от perk11
 * [Архив прошивок](https://disk.yandex.ru/d/NHwLJphOEdoeA/flash/FW) от Danila_Master
+* [Зеркало прошивок Danila_Master](https://stuff.pentium02.org/Siemens/) от Pentium02
+* [Прошивки, софт, схемы, мануалы и солюшены торрент](https://rutracker.org/forum/viewtopic.php?t=2273781)
+* [Зеркало предыдущего пункта с rutracker.org](https://stuff.pentium02.org/Siemens_rutracker.tar.gz)
