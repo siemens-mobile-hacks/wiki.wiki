@@ -3,7 +3,7 @@
 Model | VS2 | VS3 | VS6 | VS7 ☑ | SA6 | SA7 ☑ | MX6 | MX7
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Photo | ![image](https://github.com/user-attachments/assets/f9e302b5-176d-442d-8018-80942bd6075c) | ![image](https://github.com/user-attachments/assets/f7fe39d4-1b24-4803-be1c-2ff0a9a460da) | ![image](https://github.com/user-attachments/assets/2b27fcc8-c04b-43a5-a863-960446b54779) | ![image](https://github.com/user-attachments/assets/297e2818-4d49-4fd3-ad90-236c971c0a27) | ![image](https://github.com/user-attachments/assets/5be9c7dc-8c6f-4569-86f9-1502ba3959df) | ![image](https://github.com/user-attachments/assets/d6977aa3-e62f-4ea5-9d58-76111ecdc164) | ![image](https://github.com/user-attachments/assets/a49cb20b-d0ca-47eb-a42e-854713ff51a8) | ![image](https://github.com/user-attachments/assets/38563618-897d-4f1a-b3a2-10f441217e31)
-FCCID | FCCID | NWJ23C002A | FCCID | NWJ26C001A | FCCID | FCCID | FCCID | FCCID
+FCCID |  | NWJ23C002A |   | NWJ26C001A |   |   |   |  
 OS | APOXI | APOXI | APOXI | APOXI | APOXI | APOXI | APOXI | APOXI
 CPU | PMB8875 | PMB8875 | PMB8875 | PMB8875 | PMB8875 | PMB8875 | PMB8875 | PMB8875
 POWER | ? | PMB6812 | ? | PMB6811 | ? | PMB6811 | ? | PMB6811
