@@ -1,4 +1,4 @@
-[← Back to the index](/wiki)
+[← Back to the index](./wiki)
 
 # Manuals
 1. [How to start reverse engineering Siemens phones.](./how-start.md)
