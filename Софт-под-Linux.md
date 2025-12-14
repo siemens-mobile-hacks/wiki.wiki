@@ -11,7 +11,7 @@ wine автоматически создаёт симлинки в ~/wine/.dosde
 
 [Web-Tools](https://siepatch.dev/web-tools/) работает с PL2303 для снятия скриншотов и дампов памяти.
 
-В случае ошибки проверьте права на /dev/ttyUSB0. Возможно необходимо сделать `sudo chmod 666 /dev/ttyUSB0` и/или `sudo usermod -a -G uucp username`.
+В случае ошибки проверьте права на /dev/ttyUSB0. Возможно необходимо сделать `sudo chmod 666 /dev/ttyUSB0`. Чтобы работало постоянно, добавить пользователя в группу uucp и перелогиниться `sudo usermod -a -G uucp username`.
 
 
 PapuaUtils работает в wine:
