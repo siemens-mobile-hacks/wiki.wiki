@@ -11,4 +11,4 @@
 
 PapuaUtils работает в wine. wine автоматически создаёт симлинки в ~/wine/.dosdevices. Чтобы найти нужный COM-port, выполните `ls -l ~/.wine/dosdevices|grep ttyUSB`
 
-<img width="960" height="582" alt="image" src="https://github.com/user-attachments/assets/15c47dd8-4b98-4175-affb-95c8ade26120" />
+<img alt="Скриншот PapuaUtils" src="https://github.com/user-attachments/assets/15c47dd8-4b98-4175-affb-95c8ade26120" />
