@@ -20,3 +20,7 @@ Joker работает в wine:
 <img alt="Joker в wine" src="https://github.com/user-attachments/assets/ffad9962-a10b-49f3-86e0-654daf542744" />
 V_Klay работает в wine:
 <img alt="V_Klay running in wine" src="https://github.com/user-attachments/assets/d245f348-126e-48c2-9a6b-9b8e157bb702" />
+WinSwup работает в wine:
+<img alt="image" src="https://github.com/user-attachments/assets/66f7a7cf-8021-4068-aba9-4ab5bdc40861" />
+
+SiMoCo и VSFE работают в wine
