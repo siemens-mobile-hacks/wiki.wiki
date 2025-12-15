@@ -18,3 +18,5 @@ PapuaUtils работает в wine:
 <img alt="Скриншот PapuaUtils" src="https://github.com/user-attachments/assets/15c47dd8-4b98-4175-affb-95c8ade26120" />
 Joker работает в wine:
 <img alt="Joker в wine" src="https://github.com/user-attachments/assets/ffad9962-a10b-49f3-86e0-654daf542744" />
+V_Klay работает в wine:
+<img alt="V_Klay running in wine" src="https://github.com/user-attachments/assets/d245f348-126e-48c2-9a6b-9b8e157bb702" />
